@@ -1,0 +1,38 @@
+# ============================================================
+# Study & Habit Tracker — Git Ignore
+# ============================================================
+
+# --- Environment & Secrets ---
+.env
+*.pem
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.spec
+
+# --- Virtual Environment ---
+venv/
+.venv/
+env/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- PyInstaller ---
+*.manifest
+*.exe

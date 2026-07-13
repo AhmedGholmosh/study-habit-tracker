@@ -1,0 +1,21 @@
+# ============================================================
+# Study & Habit Tracker — Python Dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# ============================================================
+
+# --- Database ---
+psycopg2-binary>=2.9.9        # PostgreSQL adapter (binary wheel, no C compiler needed)
+python-dotenv>=1.0.0           # Load .env files into os.environ
+
+# --- Desktop GUI ---
+customtkinter>=5.2.0           # Modern, dark-mode tkinter widgets
+Pillow>=10.0.0                 # Image support for CTkImage / icons
+tkcalendar>=1.6.1              # Date picker widget for daily view
+
+# --- Telegram Bot ---
+pyTelegramBotAPI>=4.14.0       # Telegram Bot API wrapper (polling mode)
+schedule>=1.2.0                # Lightweight in-process scheduler (daily trigger)
+
+# --- Build (optional, install separately) ---
+# pyinstaller>=6.0.0           # Uncomment when packaging the .exe

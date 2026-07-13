@@ -1,0 +1,3 @@
+"""
+Desktop UI components package.
+"""
